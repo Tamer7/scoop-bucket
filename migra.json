@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Tamer7/migra/releases/download/v0.1.0/migra_0.1.0_Windows_x86_64.zip",
+            "bin": [
+                "migra.exe"
+            ],
+            "hash": "7b2cf87f31269180209dbe313c0e116e773a6f30d1966b83aaa27ecebc9c9952"
+        },
+        "arm64": {
+            "url": "https://github.com/Tamer7/migra/releases/download/v0.1.0/migra_0.1.0_Windows_arm64.zip",
+            "bin": [
+                "migra.exe"
+            ],
+            "hash": "69e9c0b42ba3d865cff8100c61b3598c38224b7d0971b3030f16b38e800d3916"
+        }
+    },
+    "homepage": "https://github.com/Tamer7/migra",
+    "license": "MIT",
+    "description": "A CLI tool for orchestrating database migrations across microservices."
+}
